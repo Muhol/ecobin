@@ -1,0 +1,19 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.mohol.ecobin.admin" >
+4
+5    <uses-sdk android:minSdkVersion="23" />
+6
+7    <application>
+7-->/home/mohol/MOHOL/PROJECTS /OFFICIAL PROJECTS/ecobin/adminmodule/src/main/AndroidManifest.xml:2:5-6:19
+8        <activity
+8-->/home/mohol/MOHOL/PROJECTS /OFFICIAL PROJECTS/ecobin/adminmodule/src/main/AndroidManifest.xml:3:9-5:38
+9            android:name="com.mohol.ecobin.admin.ui.AdminDashboardActivity"
+9-->/home/mohol/MOHOL/PROJECTS /OFFICIAL PROJECTS/ecobin/adminmodule/src/main/AndroidManifest.xml:3:19-60
+10            android:exported="true"
+10-->/home/mohol/MOHOL/PROJECTS /OFFICIAL PROJECTS/ecobin/adminmodule/src/main/AndroidManifest.xml:5:13-36
+11            android:theme="@style/Theme.Ecobin" />
+11-->/home/mohol/MOHOL/PROJECTS /OFFICIAL PROJECTS/ecobin/adminmodule/src/main/AndroidManifest.xml:4:13-48
+12    </application>
+13
+14</manifest>

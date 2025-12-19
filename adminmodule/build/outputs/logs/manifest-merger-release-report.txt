@@ -1,0 +1,26 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/mohol/MOHOL/PROJECTS /OFFICIAL PROJECTS/ecobin/adminmodule/src/main/AndroidManifest.xml:1:1-7:12
+INJECTED from /home/mohol/MOHOL/PROJECTS /OFFICIAL PROJECTS/ecobin/adminmodule/src/main/AndroidManifest.xml:1:1-7:12
+	package
+		INJECTED from /home/mohol/MOHOL/PROJECTS /OFFICIAL PROJECTS/ecobin/adminmodule/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/mohol/MOHOL/PROJECTS /OFFICIAL PROJECTS/ecobin/adminmodule/src/main/AndroidManifest.xml:1:11-69
+application
+ADDED from /home/mohol/MOHOL/PROJECTS /OFFICIAL PROJECTS/ecobin/adminmodule/src/main/AndroidManifest.xml:2:5-6:19
+activity#com.mohol.ecobin.admin.ui.AdminDashboardActivity
+ADDED from /home/mohol/MOHOL/PROJECTS /OFFICIAL PROJECTS/ecobin/adminmodule/src/main/AndroidManifest.xml:3:9-5:38
+	android:exported
+		ADDED from /home/mohol/MOHOL/PROJECTS /OFFICIAL PROJECTS/ecobin/adminmodule/src/main/AndroidManifest.xml:5:13-36
+	android:theme
+		ADDED from /home/mohol/MOHOL/PROJECTS /OFFICIAL PROJECTS/ecobin/adminmodule/src/main/AndroidManifest.xml:4:13-48
+	android:name
+		ADDED from /home/mohol/MOHOL/PROJECTS /OFFICIAL PROJECTS/ecobin/adminmodule/src/main/AndroidManifest.xml:3:19-60
+uses-sdk
+INJECTED from /home/mohol/MOHOL/PROJECTS /OFFICIAL PROJECTS/ecobin/adminmodule/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/mohol/MOHOL/PROJECTS /OFFICIAL PROJECTS/ecobin/adminmodule/src/main/AndroidManifest.xml
+INJECTED from /home/mohol/MOHOL/PROJECTS /OFFICIAL PROJECTS/ecobin/adminmodule/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /home/mohol/MOHOL/PROJECTS /OFFICIAL PROJECTS/ecobin/adminmodule/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/mohol/MOHOL/PROJECTS /OFFICIAL PROJECTS/ecobin/adminmodule/src/main/AndroidManifest.xml

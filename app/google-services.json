@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "840842047592",
+    "project_id": "ecobin-12593",
+    "storage_bucket": "ecobin-12593.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:840842047592:android:e0515cc09b3fa879d00bdd",
+        "android_client_info": {
+          "package_name": "com.mohol.ecobin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5jiImYrkgXBi2PJ79zXZFzHLfOASyZsM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

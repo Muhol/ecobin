@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#5C4033</color>
+    <color name="background">#5C4033</color>
+    <color name="black">#FFFFFFFF</color>
+    <color name="chestnut">#8B5E3C</color>
+    <color name="expresso">#3B2F2F</color>
+    <color name="gray">#919191</color>
+    <color name="gray_deep">#f1f1f1</color>
+    <color name="half_transparent">#80FFFFFF</color>
+    <color name="input_bg">#30808080</color>
+    <color name="primary">#A97458</color>
+    <color name="secondary">#111111</color>
+    <color name="white">#FF000000</color>
+    <style name="Base.Theme.Ecobin" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+        <item name="colorControlHighlight">@android:color/transparent</item>
+        <item name="android:colorControlHighlight">@android:color/transparent</item>
+        <item name="android:fontFamily">@font/nunito</item>
+        <item name="fontFamily">@font/nunito</item>
+    </style>
+    <style name="BottomNavActiveText" parent="TextAppearance.AppCompat.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="BottomNavInactiveText" parent="TextAppearance.AppCompat.Caption">
+        <item name="android:textSize">12sp</item>
+    </style>
+    <style name="Theme.Ecobin" parent="Base.Theme.Ecobin"/>
+</resources>

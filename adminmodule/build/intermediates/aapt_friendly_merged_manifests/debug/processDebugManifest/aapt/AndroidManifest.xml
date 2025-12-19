@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.mohol.ecobin.admin" >
+
+    <uses-sdk android:minSdkVersion="23" />
+
+    <application>
+        <activity
+            android:name="com.mohol.ecobin.admin.ui.AdminDashboardActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Ecobin" />
+    </application>
+
+</manifest>
